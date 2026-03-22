@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For page transitions and interactive element animations to provide a premium feel"
+  "react-hook-form": "For robust form state management in checkout, login, and admin areas"
+  "@hookform/resolvers": "To integrate Zod validation with react-hook-form"
+  "zod": "For client-side schema validation of forms"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without style conflicts"
+  "date-fns": "For formatting order dates beautifully"
+
+images:
+  - path: "artifacts/shopease/public/images/hero-banner.png"
+    description: "A clean, modern, minimalist e-commerce hero banner showing subtle lifestyle products like a sleek watch, a leather bag, and modern sunglasses arranged elegantly on a pristine white marble background with soft natural lighting and shadows."
+    aspect_ratio: "16:9"
+  - path: "artifacts/shopease/public/images/empty-cart.png"
+    description: "A minimalist, premium 3D illustration of an empty shopping bag or cart, using soft elegant monochromatic tones with a touch of silver."
+    aspect_ratio: "1:1"
+
+notes:
+  - The backend uses JWT authentication. Tokens will be stored in localStorage as 'shopease_token' and attached as Bearer tokens to API requests.
+  - The React Query hooks generated in @workspace/api-client-react will be wrapped to automatically inject this token.
